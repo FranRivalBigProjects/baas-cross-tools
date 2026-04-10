@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let f1=+f.value,a1=+a.value;if(!f1||!a1){res.innerText='Enter values';return;}res.innerText=f1<a1?'Firebase lower latency':'Appwrite lower latency';}

@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let a1=+a.value,b1=+b.value;if(!a1||!b1){res.innerText='Enter values';return;}res.innerText=a1>b1?'Firebase wins':'Supabase wins';}

@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let s1=+s.value,f1=+f.value;if(!s1||!f1){res.innerText='Enter values';return;}res.innerText=s1>f1?'Supabase faster':'Firebase faster';}

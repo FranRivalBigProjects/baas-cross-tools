@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let a1=+a.value,s1=+s.value;if(!a1||!s1){res.innerText='Enter values';return;}res.innerText=a1>s1?'Appwrite simpler':'Supabase stronger';}
